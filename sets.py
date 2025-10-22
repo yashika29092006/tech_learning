@@ -1,42 +1,42 @@
 # rainfall_data = {120, 150, 180, 120, 90, 110, 130}
-# # (This set represents the rainfall in mm recorded across various districts this week.)
-# # How many rainfall values are in the set?
-# # Can you directly change the value of an item in a set? What output would you get when you try to change the value using its index ?
-# # Check if 150 is present inside rainfall_data. (hint: use in keyword and research)
-# # Convert the set to a list 
-# # Print every rainfall value by traversing through the set.
-# # Remove the value 120 from the above set.
-# # Add the value 110 to the above set and observe if any changes happen ? Why does 110 not appear twice ?
+# # # (This set represents the rainfall in mm recorded across various districts this week.)
+# # # How many rainfall values are in the set?
+# # # Can you directly change the value of an item in a set? What output would you get when you try to change the value using its index ?
+# # # Check if 150 is present inside rainfall_data. (hint: use in keyword and research)
+# # # Convert the set to a list 
+# # # Print every rainfall value by traversing through the set.
+# # # Remove the value 120 from the above set.
+# # # Add the value 110 to the above set and observe if any changes happen ? Why does 110 not appear twice ?
 
 
-# # 1
+# # # 1
 # print(len(rainfall_data))
 
-# # 2
-# # rainfall_data[0]= 190
-# # This error comes 'set' object does not support item assignment because sets are unordered,so did'nt change the values using index
+# # # 2
+# rainfall_data[0]= 190
+# # # This error comes 'set' object does not support item assignment because sets are unordered,so did'nt change the values using index
 
-# # 3
+# # # 3
 # if 150 in rainfall_data:
 #     print("present")
 # else:
 #     print("Not present")
 
-# # 4
+# # # 4
 # x=list(rainfall_data)
 # print(x)
 
-# # 5
+# # # 5
 # for i in rainfall_data:
 #     print(i)
-# # 6
+# # # 6
 # rainfall_data.remove(120)
 # print(rainfall_data)
 
 # # 7
 # rainfall_data.add(110)
 # print(rainfall_data)
-# sets does'nt allow duplicate elements only it allows unique
+# # sets does'nt allow duplicate elements only it allows unique
 
 # activity 2
 rainfall_chennai = {120, 140, 160, 180}
@@ -69,5 +69,18 @@ unique = rainfall_chennai - (rainfall_madurai.union(rainfall_coimbatore))
 print(unique)
 
 # 5
+min_value = min(rainfall_madurai) , min(rainfall_chennai)
+print(min_value)
 
+# 6
+increase = {x+10 for x in rainfall_chennai}
+print(increase)
+
+# 7
+rainfall_coimbatore = {100, 120, 180, 200}
+del rainfall_coimbatore
+
+# 8
+rainfall_chennai.clear()
+print(rainfall_chennai)
 
